@@ -163,7 +163,7 @@ def test_security_policy_exists_and_bilingual_parity():
     assert "security@open-bricks.org" in text
     assert "support@lukasgeiger.com" in text
     assert "48 hours" in text or "48 Stunden" in text
-    assert "https://github.com/ellmos-ai/agent-ops-stack/security/advisories/new" in text
+    assert "https://github.com/open201miles/agent-ops-stack/security/advisories/new" in text
 
 
 def test_pyproject_pep621_metadata_and_urls():
@@ -291,8 +291,8 @@ def test_third_party_licenses_inventory():
         "sync-master",
         "build-your-users-mind",
         "skills",
-        "ellmos-controlcenter-mcp",
-        "ellmos-homebase-mcp",
+        "controlcenter-mcp",
+        "homebase-mcp",
         "clutch",
     ):
         assert name in text

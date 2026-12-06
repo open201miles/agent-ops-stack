@@ -15,7 +15,7 @@ The installer does not enforce manifest `boundaries`, apply an operating-system 
 
 ### Reporting a vulnerability
 
-Please report security issues privately through [GitHub Security Advisories](https://github.com/ellmos-ai/agent-ops-stack/security/advisories/new). If that route is unavailable, contact:
+Please report security issues privately through [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). If that route is unavailable, contact:
 
 - `security@ellmos.ai`
 - `security@open-bricks.org`
@@ -44,7 +44,7 @@ Der Installer setzt die `boundaries` des Manifests nicht durch, richtet keine Be
 
 ### Sicherheitslücke melden
 
-Melde Sicherheitsprobleme vertraulich über [GitHub Security Advisories](https://github.com/ellmos-ai/agent-ops-stack/security/advisories/new). Falls dieser Weg nicht verfügbar ist, wende dich an:
+Melde Sicherheitsprobleme vertraulich über [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). Falls dieser Weg nicht verfügbar ist, wende dich an:
 
 - `security@ellmos.ai`
 - `security@open-bricks.org`
