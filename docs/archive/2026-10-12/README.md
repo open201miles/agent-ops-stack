@@ -3,9 +3,9 @@
 <img src="../../../assets/banner.png" alt="agent-ops-stack" width="100%">
 
 <p align="center">
-  <a href="https://github.com/ellmos-ai/agent-ops-stack"><img src="https://img.shields.io/badge/Manifest-ellmos--stack--manifest--v1-blue.svg" alt="Manifest Schema"></a>
-  <a href="https://github.com/ellmos-ai/agent-ops-stack"><img src="https://img.shields.io/badge/version-1.3.4-blue.svg" alt="Version"></a>
-  <a href="https://github.com/ellmos-ai/agent-ops-stack/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-brightgreen.svg" alt="CI Status"></a>
+  <a href="https://github.com/open201miles/agent-ops-stack"><img src="https://img.shields.io/badge/Manifest-ellmos--stack--manifest--v1-blue.svg" alt="Manifest Schema"></a>
+  <a href="https://github.com/open201miles/agent-ops-stack"><img src="https://img.shields.io/badge/version-1.3.4-blue.svg" alt="Version"></a>
+  <a href="https://github.com/open201miles/agent-ops-stack/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-brightgreen.svg" alt="CI Status"></a>
   <a href="../../../tests/"><img src="https://img.shields.io/badge/tests-61%20passed%20%7C%20100%25-brightgreen.svg" alt="Tests"></a>
   <a href="../../../agent-ops.manifest.json"><img src="https://img.shields.io/badge/Composed__Modules-7-informational.svg" alt="Composed Modules"></a>
   <img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg" alt="Python Versions">
@@ -37,7 +37,7 @@ is away, and align cross-device workflows safely.
 This repository is composition and documentation, not monolithic source code: it lists
 seven focused, independently maintained modules in [`agent-ops.manifest.json`](../../../agent-ops.manifest.json)
 and provides a thin installer ([`install.sh`](../../../install.sh)) that clones and reports their
-wiring. See [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) for the shared stack
+wiring. See [open201miles/stacks](https://github.com/open201miles/stacks) for the shared stack
 manifest schema specification and ecosystem catalog.
 
 Machine-readable context for LLMs and agentic tools: [`llms.txt`](../../../llms.txt).
@@ -134,9 +134,9 @@ your AI coding agent
 | [VIEW 3: RUNTIME PERSISTENCE, LOCAL STORAGE & STATE REGISTRIES]                                    |
 |  * Fail-Closed File Locking [INV-LOCK-03]: LOCK*.txt atomic tokens managed by dev-bricks/lock-master|
 |  * Structured Ticket Dispatch [INV-ROUT-04]: dev-bricks/ticket-master markdown queue & registries   |
-|  * Empirical Decision Avatar [INV-AVAT-05]: ellmos-ai/build-your-users-mind persona arbitration    |
+|  * Empirical Decision Avatar [INV-AVAT-05]: open201miles/build-your-users-mind persona arbitration    |
 |  * Cross-Device Slot Synchronization [INV-SYNC-09]: dev-bricks/sync-master host slots & barriers   |
-|  * Reusable Skill Pack: ellmos-ai/skills catalog, agent role profiles & semantic tool bundles      |
+|  * Reusable Skill Pack: open201miles/skills catalog, agent role profiles & semantic tool bundles      |
 +----------------------------------------------------------------------------------------------------+
                                                   |
                                                   v
@@ -246,10 +246,10 @@ The table below contrasts `agent-ops-stack` against four common industry alterna
 | **ticket-master** | Cross-platform, multi-provider workflow engine: captures problem descriptions, scores priority, and routes tickets to appropriate projects or delegates | `ticket-routing` | — | [dev-bricks/ticket-master](https://github.com/dev-bricks/ticket-master) |
 | **lock-master** | Zero-dependency, config-driven file lock system (`LOCK*.txt`): signals active project usage to prevent concurrent editing collisions | `locking` | — | [dev-bricks/lock-master](https://github.com/dev-bricks/lock-master) |
 | **sync-master** | Serverless file-sync coordination: slot rules and gated daily sync rituals across multi-machine setups | `file-sync` | — | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) |
-| **build-your-users-mind** | Empirical user decision-avatar: constructs a theory-of-mind model from interaction history to guide autonomous decisions in operator absence | `decision-avatar` | `interaction-logs` | [ellmos-ai/build-your-users-mind](https://github.com/ellmos-ai/build-your-users-mind) |
-| **skills** | Portable AI skill library in Anthropic `SKILL.md` format: standalone process skills, developer workflows, and utility toolchains | `skill-pack` | — | [ellmos-ai/skills](https://github.com/ellmos-ai/skills) |
-| **controlcenter-mcp** | MCP control plane: discovers local MCP servers, reads profile files, resolves capability bundles, and recommends task-specific tool configurations | `control-plane` | `skill-pack` | [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) |
-| **homebase-mcp** | Local-first MCP server for shared memory, knowledge, routing, swarm patterns, and task facade over canonical local stores | `mcp-runtime`, `memory-facade`, `task-facade` | `locking`, `ticket-routing` | [ellmos-ai/ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) |
+| **build-your-users-mind** | Empirical user decision-avatar: constructs a theory-of-mind model from interaction history to guide autonomous decisions in operator absence | `decision-avatar` | `interaction-logs` | [open201miles/build-your-users-mind](https://github.com/open201miles/build-your-users-mind) |
+| **skills** | Portable AI skill library in Anthropic `SKILL.md` format: standalone process skills, developer workflows, and utility toolchains | `skill-pack` | — | [open201miles/skills](https://github.com/open201miles/skills) |
+| **controlcenter-mcp** | MCP control plane: discovers local MCP servers, reads profile files, resolves capability bundles, and recommends task-specific tool configurations | `control-plane` | `skill-pack` | [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) |
+| **homebase-mcp** | Local-first MCP server for shared memory, knowledge, routing, swarm patterns, and task facade over canonical local stores | `mcp-runtime`, `memory-facade`, `task-facade` | `locking`, `ticket-routing` | [open201miles/homebase-mcp](https://github.com/open201miles/homebase-mcp) |
 
 ### Component Interoperability & Communication Wire Protocols
 
@@ -291,13 +291,13 @@ flowchart TD
   end
 
   subgraph DECISION ["Decision & Memory Layer"]
-    BYUM["ellmos-ai/build-your-users-mind\n(decision-avatar)"]
-    SK["ellmos-ai/skills\n(skill-pack)"]
+    BYUM["open201miles/build-your-users-mind\n(decision-avatar)"]
+    SK["open201miles/skills\n(skill-pack)"]
   end
 
   subgraph MCP ["MCP Control Plane & Runtime"]
-    CC["ellmos-ai/ellmos-controlcenter-mcp\n(control-plane)"]
-    HB["ellmos-ai/ellmos-homebase-mcp\n(mcp-runtime)"]
+    CC["open201miles/controlcenter-mcp\n(control-plane)"]
+    HB["open201miles/homebase-mcp\n(mcp-runtime)"]
   end
 
   subgraph SYNC ["Cross-Host File Synchronization"]
@@ -447,7 +447,7 @@ Clone `agent-ops-stack` and execute the installer script to inspect or set up lo
 
 ```bash
 # 1. Clone the composition repository
-git clone https://github.com/ellmos-ai/agent-ops-stack.git
+git clone https://github.com/open201miles/agent-ops-stack.git
 cd agent-ops-stack
 
 # 2. Run the declarative installer (clones modules into ./modules/)
@@ -514,14 +514,14 @@ specification:
 | [dev-bricks/ticket-master](https://github.com/dev-bricks/ticket-master) | `dev-bricks` | Position-0 issue routing, ticket scoring, and task delegation |
 | [dev-bricks/lock-master](https://github.com/dev-bricks/lock-master) | `dev-bricks` | File locking (`LOCK*.txt`), rights evaluation, and concurrency guards |
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | `dev-bricks` | Cross-machine slot synchronization and gated daily routines |
-| [ellmos-ai/build-your-users-mind](https://github.com/ellmos-ai/build-your-users-mind) | `ellmos-ai` | Empirical decision-avatar model derived from interaction history |
-| [ellmos-ai/skills](https://github.com/ellmos-ai/skills) | `ellmos-ai` | Portable AI skill library in standardized `SKILL.md` format |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | `ellmos-ai` | MCP control plane, server discovery, and capability bundles |
-| [ellmos-ai/ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) | `ellmos-ai` | Shared state, memory facade, and multi-agent coordination runtime |
-| [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) | `ellmos-ai` | Shared manifest schemas, validation utilities, and ecosystem stack catalog |
+| [open201miles/build-your-users-mind](https://github.com/open201miles/build-your-users-mind) | `ellmos-ai` | Empirical decision-avatar model derived from interaction history |
+| [open201miles/skills](https://github.com/open201miles/skills) | `ellmos-ai` | Portable AI skill library in standardized `SKILL.md` format |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | `ellmos-ai` | MCP control plane, server discovery, and capability bundles |
+| [open201miles/homebase-mcp](https://github.com/open201miles/homebase-mcp) | `ellmos-ai` | Shared state, memory facade, and multi-agent coordination runtime |
+| [open201miles/stacks](https://github.com/open201miles/stacks) | `ellmos-ai` | Shared manifest schemas, validation utilities, and ecosystem stack catalog |
 | [ellmos-ai/convergence-reconciler](https://github.com/ellmos-ai/convergence-reconciler) | `ellmos-ai` | Reciprocal code evaluation, variant transplantation, and Pareto fitness |
 | [ellmos-ai/ellmos-chat](https://github.com/ellmos-ai/ellmos-chat) | `ellmos-ai` | Local-first chat and agent orchestration interface |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | `ellmos-ai` | Complementary local agent-process lifecycle and job-file status tooling; not one of this repository's seven manifest modules |
+| [open201miles/coma](https://github.com/open201miles/coma) | `ellmos-ai` | Complementary local agent-process lifecycle and job-file status tooling; not one of this repository's seven manifest modules |
 | [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Background maintenance, health monitoring, and SQLite optimization |
 | [open-bricks/open-bricks](https://github.com/open-bricks/open-bricks) | `open-bricks` | Umbrella open-source developer tooling and standards collective |
 
@@ -535,7 +535,7 @@ specification:
 <a id="11-search--disambiguation"></a>
 ## 13. Search, SEO & Disambiguation
 
-- **Canonical Identity**: `ellmos-ai/agent-ops-stack` is a declarative, local-first multi-agent coordination stack composing file locking, ticket routing, user-decision avatars, skills, and an MCP control plane.
+- **Canonical Identity**: `open201miles/agent-ops-stack` is a declarative, local-first multi-agent coordination stack composing file locking, ticket routing, user-decision avatars, skills, and an MCP control plane.
 - **Disambiguation**: Unrelated to cloud SaaS observability platforms (such as AgentOps.ai), generic AgentStack scaffolding, or remote LLMOps telemetry servers.
 - **Keywords & Search Anchors**: `ellmos-ai agent-ops-stack`, `local CLI agent coordination stack`, `MCP control plane for coding agents`, `manifest-driven agent ops stack`, `lock-master ticket-master sync-master stack`, `zero-egress multi-agent harness`, `autonomous agent collision defense`, `multi-agent write collision prevention`, `local-first coding agent orchestration`, `Claude Code Codex Gemini Kimi coordination`.
 - **Target Use Cases**: Cross-agent workspace concurrency, preventing simultaneous git overwrites by LLMs, unprivileged local tool discovery via MCP stdio, machine-to-machine file synchronization without cloud races.
@@ -620,7 +620,7 @@ For complete vulnerability reporting guidelines and response timelines, consult 
 For vulnerability disclosure protocols, coordinated security reports, and response SLAs, see [`SECURITY.md`](../../../SECURITY.md):
 - **Acknowledgment SLA**: Within 48 hours.
 - **Triage SLA**: Within 5 business days.
-- **Security Advisories**: Coordinated privately via [GitHub Security Advisories](https://github.com/ellmos-ai/agent-ops-stack/security/advisories).
+- **Security Advisories**: Coordinated privately via [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories).
 
 ---
 

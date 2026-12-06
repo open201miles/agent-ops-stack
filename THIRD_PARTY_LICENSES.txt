@@ -13,15 +13,15 @@ lock-master                       4513064          MIT
 sync-master                       ed1ebf2          MIT
   https://github.com/dev-bricks/sync-master/blob/ed1ebf283bcb239d3fe52e2cdf74d7dc2e95e60c/LICENSE
 build-your-users-mind             e3843a4          MIT
-  https://github.com/ellmos-ai/build-your-users-mind/blob/e3843a4fa58e75f38a90de2fb426c5d37c0b6ec7/LICENSE
+  https://github.com/open201miles/build-your-users-mind/blob/e3843a4fa58e75f38a90de2fb426c5d37c0b6ec7/LICENSE
 skills                            3f87a45          MIT
-  https://github.com/ellmos-ai/skills/blob/3f87a456a18282ed8d07bd5634587c4da261dea3/LICENSE
+  https://github.com/open201miles/skills/blob/3f87a456a18282ed8d07bd5634587c4da261dea3/LICENSE
 controlcenter-mcp                 ab21204          MIT
-  https://github.com/ellmos-ai/ellmos-controlcenter-mcp/blob/ab2120464823d36f705031da701d630b889858a5/LICENSE
+  https://github.com/open201miles/controlcenter-mcp/blob/ab2120464823d36f705031da701d630b889858a5/LICENSE
 homebase-mcp                       0fbd06b          MIT
-  https://github.com/ellmos-ai/ellmos-homebase-mcp/blob/0fbd06b3511facf3d669ab0ef5f17b6d535824b1/LICENSE
+  https://github.com/open201miles/homebase-mcp/blob/0fbd06b3511facf3d669ab0ef5f17b6d535824b1/LICENSE
 clutch                            67c5b72          MIT
-  https://github.com/ellmos-ai/clutch/blob/67c5b72fd2ea6d1e91e47f363d8ab9f951b9fd44/LICENSE
+  https://github.com/open201miles/clutch/blob/67c5b72fd2ea6d1e91e47f363d8ab9f951b9fd44/LICENSE
 (The clutch entry was checked on 2026-10-31; the other entries on the date above.)
 
 Required installer tools are Git and either jq or Python 3. They are external tools, not bundled libraries. Git's own license is published at https://github.com/git/git/blob/master/COPYING. The Python test extra declares pytest, ruff, and conditional tomli; setuptools is the build backend. Their transitive licenses are outside this inventory.

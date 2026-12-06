@@ -8,12 +8,12 @@ A Git repository containing a JSON manifest, Bash installer, tests, CI, and docu
 
 ## Canonical links
 
-- Repository: https://github.com/ellmos-ai/agent-ops-stack
-- Manifest: https://github.com/ellmos-ai/agent-ops-stack/blob/main/agent-ops.manifest.json
-- Installer: https://github.com/ellmos-ai/agent-ops-stack/blob/main/install.sh
-- Security policy: https://github.com/ellmos-ai/agent-ops-stack/blob/main/SECURITY.md
-- License inventory: https://github.com/ellmos-ai/agent-ops-stack/blob/main/THIRD_PARTY_LICENSES.md
-- Own license: https://github.com/ellmos-ai/agent-ops-stack/blob/main/LICENSE
+- Repository: https://github.com/open201miles/agent-ops-stack
+- Manifest: https://github.com/open201miles/agent-ops-stack/blob/main/agent-ops.manifest.json
+- Installer: https://github.com/open201miles/agent-ops-stack/blob/main/install.sh
+- Security policy: https://github.com/open201miles/agent-ops-stack/blob/main/SECURITY.md
+- License inventory: https://github.com/open201miles/agent-ops-stack/blob/main/THIRD_PARTY_LICENSES.md
+- Own license: https://github.com/open201miles/agent-ops-stack/blob/main/LICENSE
 
 ## Interfaces and requirements
 
@@ -26,17 +26,17 @@ A Git repository containing a JSON manifest, Bash installer, tests, CI, and docu
 - `ticket-master`: https://github.com/dev-bricks/ticket-master
 - `lock-master`: https://github.com/dev-bricks/lock-master
 - `sync-master`: https://github.com/dev-bricks/sync-master
-- `build-your-users-mind`: https://github.com/ellmos-ai/build-your-users-mind
-- `skills`: https://github.com/ellmos-ai/skills
-- `controlcenter-mcp`: https://github.com/ellmos-ai/ellmos-controlcenter-mcp
-- `homebase-mcp`: https://github.com/ellmos-ai/ellmos-homebase-mcp
-- `clutch`: https://github.com/ellmos-ai/clutch
+- `build-your-users-mind`: https://github.com/open201miles/build-your-users-mind
+- `skills`: https://github.com/open201miles/skills
+- `controlcenter-mcp`: https://github.com/open201miles/controlcenter-mcp
+- `homebase-mcp`: https://github.com/open201miles/homebase-mcp
+- `clutch`: https://github.com/open201miles/clutch
 
 ## Related projects
 
-- COMA is an optional sibling for local agent process lifecycle and job-file status. It is not a module in this manifest: https://github.com/ellmos-ai/coma
+- COMA is an optional sibling for local agent process lifecycle and job-file status. It is not a module in this manifest: https://github.com/open201miles/coma
 - CareCenter for Codex contains unofficial Windows Codex maintenance instructions and is independently maintained: https://github.com/dev-bricks/CareCenter-for-Codex
-- ellmos-ai/stacks provides a catalog and composition overview: https://github.com/ellmos-ai/stacks
+- open201miles/stacks provides a catalog and composition overview: https://github.com/open201miles/stacks
 - open-bricks is the umbrella organization: https://github.com/open-bricks
 
 ## Security and license boundaries

@@ -6,7 +6,7 @@
 
 [Deutsche Version](README_de.md) | [Manifest](agent-ops.manifest.json) | [Installer](install.sh) | [Security policy](SECURITY.md) | [License inventory](THIRD_PARTY_LICENSES.md)
 
-[![CI](https://github.com/ellmos-ai/agent-ops-stack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ellmos-ai/agent-ops-stack/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![CI](https://github.com/open201miles/agent-ops-stack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/open201miles/agent-ops-stack/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 `agent-ops-stack` is a Git repository containing a JSON manifest, a Bash installer, and documentation. The installer clones the eight repositories named in the manifest and prints their declared `provides` and `consumes` labels. It does not run or configure those modules.
 
@@ -89,11 +89,11 @@ The manifest currently lists these eight repositories. The `provides` values bel
 | [ticket-master](https://github.com/dev-bricks/ticket-master) | `v1.11.3` | `ticket-routing` |
 | [lock-master](https://github.com/dev-bricks/lock-master) | `main` | `locking` |
 | [sync-master](https://github.com/dev-bricks/sync-master) | `main` | `file-sync` |
-| [build-your-users-mind](https://github.com/ellmos-ai/build-your-users-mind) | `master` | `decision-avatar` |
-| [skills](https://github.com/ellmos-ai/skills) | `v2026.09.03` | `skill-pack` |
-| [controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | `main` | `control-plane` |
-| [homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp) | `main` | `mcp-runtime`, `memory-facade`, `task-facade` |
-| [clutch](https://github.com/ellmos-ai/clutch) | `master` | `routing.default` |
+| [build-your-users-mind](https://github.com/open201miles/build-your-users-mind) | `master` | `decision-avatar` |
+| [skills](https://github.com/open201miles/skills) | `v2026.09.03` | `skill-pack` |
+| [controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | `main` | `control-plane` |
+| [homebase-mcp](https://github.com/open201miles/homebase-mcp) | `main` | `mcp-runtime`, `memory-facade`, `task-facade` |
+| [clutch](https://github.com/open201miles/clutch) | `master` | `routing.default` |
 
 `clutch` records `net: optional` and `~/.clutch/` as its state path: once set up by its own instructions, it can call the LLM provider endpoints you configure. The installer only clones it; it does not configure or run it. The ref is `master` because the only release tag (`v0.4.0`) predates the `routing.default` capability.
 
@@ -163,7 +163,7 @@ By default, clones go to `modules` beneath the current working directory. Pass a
 Requirements: Git, Bash, and either `jq` or Python 3. Cloning needs network access to the listed public repositories.
 
 ```sh
-git clone https://github.com/ellmos-ai/agent-ops-stack.git
+git clone https://github.com/open201miles/agent-ops-stack.git
 cd agent-ops-stack
 bash ./install.sh
 
@@ -197,9 +197,9 @@ The eight manifest repositories and their declared capabilities are listed in se
 
 | Repository | Relationship |
 | --- | --- |
-| [COMA](https://github.com/ellmos-ai/coma) | Optional sibling for local agent process lifecycle and job-file status; not listed in this stack manifest |
+| [COMA](https://github.com/open201miles/coma) | Optional sibling for local agent process lifecycle and job-file status; not listed in this stack manifest |
 | [CareCenter for Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | Optional sibling with unofficial Windows Codex maintenance instructions; independently maintained |
-| [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) | Catalog and composition overview; independently maintained |
+| [open201miles/stacks](https://github.com/open201miles/stacks) | Catalog and composition overview; independently maintained |
 | [open-bricks](https://github.com/open-bricks) | Umbrella organization |
 
 A manifest entry or sibling link does not establish compatibility or an integrated runtime.
@@ -267,7 +267,7 @@ Ubuntu CI also builds the PEP 517 wheel and source archive, verifies the metadat
 <a id="sicherheitsrichtlinie--slas"></a>
 ## 17. Security reports
 
-Report vulnerabilities through [GitHub Security Advisories](https://github.com/ellmos-ai/agent-ops-stack/security/advisories/new). The maintainer policy is to acknowledge within 48 hours and provide an initial triage assessment within five business days. These response targets do not promise a fix by a particular date.
+Report vulnerabilities through [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). The maintainer policy is to acknowledge within 48 hours and provide an initial triage assessment within five business days. These response targets do not promise a fix by a particular date.
 
 <a id="current-18"></a>
 <a id="sec-18"></a>

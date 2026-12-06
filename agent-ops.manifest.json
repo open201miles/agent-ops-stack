@@ -26,35 +26,35 @@
     },
     {
       "name": "build-your-users-mind",
-      "source": { "type": "github", "repo": "ellmos-ai/build-your-users-mind", "ref": "master" },
+      "source": { "type": "github", "repo": "open201miles/build-your-users-mind", "ref": "master" },
       "kind": "decision",
       "boundaries": { "net": "none", "paths": ["./"], "tools": [] },
       "wiring": { "provides": ["decision-avatar"], "consumes": ["interaction-logs"] }
     },
     {
       "name": "skills",
-      "source": { "type": "github", "repo": "ellmos-ai/skills", "ref": "v2026.09.03" },
+      "source": { "type": "github", "repo": "open201miles/skills", "ref": "v2026.09.03" },
       "kind": "skills",
       "boundaries": { "net": "none", "paths": [], "tools": [] },
       "wiring": { "provides": ["skill-pack"], "consumes": [] }
     },
     {
       "name": "controlcenter-mcp",
-      "source": { "type": "github", "repo": "ellmos-ai/ellmos-controlcenter-mcp", "ref": "main" },
+      "source": { "type": "github", "repo": "open201miles/controlcenter-mcp", "ref": "main" },
       "kind": "mcp",
       "boundaries": { "net": "none", "paths": ["./"], "tools": ["controlcenter_*"] },
       "wiring": { "provides": ["control-plane"], "consumes": ["skill-pack"] }
     },
     {
       "name": "homebase-mcp",
-      "source": { "type": "github", "repo": "ellmos-ai/ellmos-homebase-mcp", "ref": "main" },
+      "source": { "type": "github", "repo": "open201miles/homebase-mcp", "ref": "main" },
       "kind": "mcp",
       "boundaries": { "net": "none", "paths": ["./"], "tools": ["hb_*"] },
       "wiring": { "provides": ["mcp-runtime", "memory-facade", "task-facade"], "consumes": ["locking", "ticket-routing"] }
     },
     {
       "name": "clutch",
-      "source": { "type": "github", "repo": "ellmos-ai/clutch", "ref": "master" },
+      "source": { "type": "github", "repo": "open201miles/clutch", "ref": "master" },
       "kind": "routing",
       "boundaries": { "net": "optional", "paths": ["~/.clutch/"], "tools": [] },
       "wiring": { "provides": ["routing.default"], "consumes": [] }

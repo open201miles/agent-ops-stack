@@ -7,7 +7,7 @@ NOTICE: This is a dated record of earlier marketing and documentation work. Its 
 
 [2026-09-10 23:50 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] (Pfad B)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Branch: main
 Target Version: 1.3.2
 Umbrella Collective: open-bricks
@@ -22,10 +22,10 @@ operational layer:
   - dev-bricks/ticket-master (ticket-routing & issue dispatch)
   - dev-bricks/lock-master (file locking & exclusive edit boundaries)
   - dev-bricks/sync-master (cross-machine slot file synchronization)
-  - ellmos-ai/build-your-users-mind (decision-avatar for operator absence)
-  - ellmos-ai/skills (standardized reusable skill packs)
-  - ellmos-ai/ellmos-controlcenter-mcp (MCP server discovery & control plane)
-  - ellmos-ai/ellmos-homebase-mcp (state, memory facade, and task facade)
+  - open201miles/build-your-users-mind (decision-avatar for operator absence)
+  - open201miles/skills (standardized reusable skill packs)
+  - open201miles/controlcenter-mcp (MCP server discovery & control plane)
+  - open201miles/homebase-mcp (state, memory facade, and task facade)
 
 Rather than forcing developers into monolithic, opinionated runtime loops,
 agent-ops-stack operates declaratively via agent-ops.manifest.json (schema
@@ -150,7 +150,7 @@ without any external network egress, telemetry, or administrative privilege elev
 --------------------------------------------------------------------------------
 [2026-09-12 07:18 CEST] [GITHUBBOT_ONE_REPO_CLEANER] (Pfad A)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Target Version: 1.3.3
 
 - CI Workflow Hardening: Added `timeout-minutes: 15` runaway guardrail and `permissions: contents: read` to .github/workflows/ci.yml; standardized pytest execution via `python -m pytest -ra -v`.
@@ -165,7 +165,7 @@ Target Version: 1.3.3
 --------------------------------------------------------------------------------
 [2026-09-16 14:50 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] (Pfad B)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Branch: main
 Target Version: 1.3.4
 Umbrella Collective: open-bricks
@@ -197,7 +197,7 @@ Umbrella Collective: open-bricks
 --------------------------------------------------------------------------------
 [2026-09-21 14:18 CEST] [GITHUBBOT_ONE_REPO_CLEANER] (Pfad A)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Target Version: 1.3.4 (Version freeze preserved per T-20260920-167562623)
 Umbrella Collective: open-bricks
 
@@ -225,7 +225,7 @@ Umbrella Collective: open-bricks
 --------------------------------------------------------------------------------
 [2026-09-26 08:00 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] (Pfad B)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Branch: main
 Target Version: 1.3.4 (Version freeze preserved per T-20260920-167562623)
 Umbrella Collective: open-bricks
@@ -255,7 +255,7 @@ Umbrella Collective: open-bricks
 --------------------------------------------------------------------------------
 [2026-09-29 04:30 CEST] [GITHUBBOT_ONE_REPO_CLEANER] (Pfad A)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Target Version: 1.3.4 (Version freeze preserved per T-20260920-167562623)
 Umbrella Collective: open-bricks
 
@@ -286,7 +286,7 @@ Umbrella Collective: open-bricks
 --------------------------------------------------------------------------------
 [2026-10-02 03:20 CEST] [GITHUBBOT_ONE_REPO_CLEANER] (Pfad A)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Target Version: 1.3.4 (Version freeze preserved per T-20260920-167562623)
 Umbrella Collective: open-bricks
 
@@ -315,7 +315,7 @@ Umbrella Collective: open-bricks
 --------------------------------------------------------------------------------
 [2026-10-03 11:55 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] (Pfad B)
 Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
-Repository: ellmos-ai/agent-ops-stack
+Repository: open201miles/agent-ops-stack
 Target Version: 1.3.4 (Version freeze preserved per T-20260920-167562623)
 Umbrella Collective: open-bricks
 
