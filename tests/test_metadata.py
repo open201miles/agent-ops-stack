@@ -291,8 +291,8 @@ def test_third_party_licenses_inventory():
         "sync-master",
         "build-your-users-mind",
         "skills",
-        "ellmos-controlcenter-mcp",
-        "ellmos-homebase-mcp",
+        "controlcenter-mcp",
+        "homebase-mcp",
         "clutch",
     ):
         assert name in text
