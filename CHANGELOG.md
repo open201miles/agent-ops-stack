@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Security (2026-12-14)
+
+- Security contact fallback: private vulnerability reporting is not enabled for this repository and the retired security and maintainer mailboxes no longer deliver, so `SECURITY.md` (EN/DE) drops them and names a detail-free "Security contact request" issue as fallback. There is no monitored security mailbox; response times stay best-effort targets. `tests/test_metadata.py` asserts the fallback and the absence of the dead addresses.
+
 ### Added (2026-10-31)
 
 - Added `clutch` (provider-neutral LLM/task router, `ellmos-ai/clutch`) as the eighth manifest module, providing `routing.default`. Documented in `README.md`, `README_de.md`, `llms.txt`, and both license inventories; module counts updated from seven to eight.

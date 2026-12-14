@@ -15,17 +15,15 @@ The installer does not enforce manifest `boundaries`, apply an operating-system 
 
 ### Reporting a vulnerability
 
-Please report security issues privately through [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). If that route is unavailable, contact:
+Please report security issues privately through [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/agent-ops-stack/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
 
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
+There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
 Include the affected repository commit or manifest ref, the relevant files, and a reproducible description. Do not include live credentials or unrelated personal data. Avoid public disclosure until a maintainer has had a chance to assess the report.
 
 ### Maintainer response policy
 
-The maintainer policy is to acknowledge a report within **48 hours** and provide an initial triage assessment within **five business days**. These are response targets. They do not promise a remediation date, a security certification, or a particular outcome.
+The maintainer policy is to acknowledge a report within **48 hours** and provide an initial triage assessment within **five business days**. These are best-effort response targets. They do not promise a remediation date, a security certification, or a particular outcome.
 
 ### License and legal scope
 
@@ -44,17 +42,15 @@ Der Installer setzt die `boundaries` des Manifests nicht durch, richtet keine Be
 
 ### Sicherheitslücke melden
 
-Melde Sicherheitsprobleme vertraulich über [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). Falls dieser Weg nicht verfügbar ist, wende dich an:
+Melde Sicherheitsprobleme vertraulich über [GitHub Security Advisories](https://github.com/open201miles/agent-ops-stack/security/advisories/new). **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/agent-ops-stack/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
 
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
+Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
 Nenne den betroffenen Repository-Commit oder die Manifest-Referenz, die relevanten Dateien und eine reproduzierbare Beschreibung. Füge keine aktiven Zugangsdaten oder sachfremden personenbezogenen Daten bei. Veröffentliche Details nach Möglichkeit erst, wenn Maintainer den Bericht prüfen konnten.
 
 ### Reaktionsrichtlinie der Maintainer
 
-Die Maintainer-Richtlinie sieht eine Eingangsbestätigung innerhalb von **48 Stunden** und eine erste Triage-Einschätzung innerhalb von **fünf Werktagen** vor. Das sind Reaktionsziele. Sie versprechen weder einen Behebungstermin noch eine Sicherheitszertifizierung oder ein bestimmtes Ergebnis.
+Die Maintainer-Richtlinie sieht eine Eingangsbestätigung innerhalb von **48 Stunden** und eine erste Triage-Einschätzung innerhalb von **fünf Werktagen** vor. Das sind Best-Effort-Reaktionsziele. Sie versprechen weder einen Behebungstermin noch eine Sicherheitszertifizierung oder ein bestimmtes Ergebnis.
 
 ### Lizenz und rechtlicher Umfang
 
