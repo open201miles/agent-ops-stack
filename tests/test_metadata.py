@@ -159,9 +159,11 @@ def test_security_policy_exists_and_bilingual_parity():
 
     assert "## English" in text
     assert "## Deutsch" in text
-    assert "security@ellmos.ai" in text
-    assert "security@open-bricks.org" in text
-    assert "support@lukasgeiger.com" in text
+    # PVR is disabled for this repository: detail-free issue fallback, no dead mailboxes (EN + DE).
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in text, f"Undeliverable {dead} contact in SECURITY.md"
+    assert text.count("issues/new?title=Security%20contact%20request") == 2
+    assert "best-effort response targets" in text
     assert "48 hours" in text or "48 Stunden" in text
     assert "https://github.com/open201miles/agent-ops-stack/security/advisories/new" in text
 
